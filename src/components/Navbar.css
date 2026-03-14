@@ -1,0 +1,25 @@
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:white;
+}
+
+.logo{
+color:#4f46e5;
+}
+
+.nav-links{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.login-btn{
+background:#4f46e5;
+color:white;
+border:none;
+padding:8px 18px;
+border-radius:6px;
+}
