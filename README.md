@@ -171,6 +171,6 @@ This project helped me improve my understanding of:
 
 Aizah Sarfaraz
 
-GitHub: https://github.com/your-github-username
+GitHub: https://github.com/Aizah0812
 
-LinkedIn: https://linkedin.com/in/your-linkedin-profile
+LinkedIn: https://www.linkedin.com/in/aizah-se
